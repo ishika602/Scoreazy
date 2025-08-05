@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Scoreazy's Confidence Building Microcourse helps students in Grades 3-5 develop self-esteem, communication skills, and a positive mindset for academic success.">
+    <title>Confidence Building for Grades 3-5 | Scoreazy Microcourses</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+  
+    <div class="toast" id="toast">
+        Thank you for your interest! We'll contact you soon.
+    </div>
+
+    <div class="modal" id="enrollModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h3 class="modal-title">Enroll in Confidence Building Course</h3>
+            <form id="enrollForm">
+                <div class="form-group">
+                    <label for="parentName">Parent's Name</label>
+                    <input type="text" id="parentName" name="parentName" required>
+                </div>
+                <div class="form-group">
+                    <label for="childName">Child's Name</label>
+                    <input type="text" id="childName" name="childName" required>
+                </div>
+                <div class="form-group">
+                    <label for="childGrade">Child's Grade</label>
+                    <select id="childGrade" name="childGrade" required>
+                        <option value="">Select Grade</option>
+                        <option value="3">Grade 3</option>
+                        <option value="4">Grade 4</option>
+                        <option value="5">Grade 5</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="program">Program Choice</label>
+                    <select id="program" name="program" required>
+                        <option value="">Select Program</option>
+                        <option value="self-paced">Self-Paced Course ($49)</option>
+                        <option value="guided">Guided Program ($99)</option>
+                    </select>
+                </div>
+                <button type="submit" class="form-submit">Submit Enrollment</button>
+            </form>
+        </div>
+    </div>
+
+    
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">
+                    <!-- <img src="https://via.placeholder.com/40x40" alt="Scoreazy Logo"> -->
+                    SCOREAZY
+                </a>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#details">Details</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title animate__animated animate__fadeInDown">Build Confidence for Grades 3-5</h1>
+                    <p class="hero-subtitle animate__animated animate__fadeInDown animate__delay-1s">Our engaging microcourse helps young students develop self-esteem, communication skills, and a positive mindset for academic and social success.</p>
+                    <div class="hero-buttons animate__animated animate__fadeInUp animate__delay-1s">
+                        <a href="#" class="btn btn-primary" id="enrollBtn">Enroll Now</a>
+                        <a href="#features" class="btn btn-outline">Learn More</a>
+                    </div>
+                    <div class="hero-stats animate__animated animate__fadeInUp animate__delay-2s">
+                        <div class="stat-item">
+                            <div class="stat-number">1,200+</div>
+                            <div class="stat-label">Students Helped</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">94%</div>
+                            <div class="stat-label">Satisfaction Rate</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">4.9/5</div>
+                            <div class="stat-label">Parent Reviews</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.pexels.com/photos/8466777/pexels-photo-8466777.jpeg" alt="Happy students learning together" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="features section" id="features">
+        <div class="container">
+            <h2 class="section-title text-center">Why Choose Our Confidence Building Course?</h2>
+            <p class="section-subtitle text-center">We blend educational psychology with engaging activities to create lasting positive change in young learners.</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="feature-title">Growth Mindset</h3>
+                    <p class="feature-desc">Students learn that abilities can be developed through dedication and hard work.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3 class="feature-title">Communication Skills</h3>
+                    <p class="feature-desc">Interactive exercises help students express themselves clearly and confidently.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="feature-title">Social Confidence</h3>
+                    <p class="feature-desc">Activities designed to help students feel comfortable in social and academic settings.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="feature-title">Self-Esteem</h3>
+                    <p class="feature-desc">Students learn to recognize and appreciate their unique strengths and qualities.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3 class="feature-title">Achievement</h3>
+                    <p class="feature-desc">Celebrating small wins builds confidence for tackling bigger challenges.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gamepad"></i>
+                    </div>
+                    <h3 class="feature-title">Fun Learning</h3>
+                    <p class="feature-desc">Game-based activities keep students engaged while they learn important skills.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="course-details section" id="details">
+        <div class="container">
+            <div class="details-container">
+                <div class="details-image">
+                    <img src="https://images.pexels.com/photos/8466716/pexels-photo-8466716.jpeg" alt="Students participating in confidence-building activity" loading="lazy">
+                </div>
+                <div class="details-content">
+                    <h2 class="section-title">What Your Child Will Learn</h2>
+                    <p>Our 4-week microcourse is designed specifically for students in grades 3-5, with age-appropriate activities and lessons.</p>
+                    
+                    <div class="details-list">
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div>
+                                <h3>Positive Self-Talk</h3>
+                                <p>Replace negative thoughts with empowering statements</p>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div>
+                                <h3>Body Language</h3>
+                                <p>Confident posture and eye contact techniques</p>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div>
+                                <h3>Public Speaking</h3>
+                                <p>Simple strategies for speaking up in class</p>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div>
+                                <h3>Making Friends</h3>
+                                <p>How to initiate conversations and join groups</p>
+                            </div>
+                        </div>
+                        
+                        <div class="detail-item">
+                            <div class="detail-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <div>
+                                <h3>Coping Skills</h3>
+                                <p>Managing nervousness and handling mistakes</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="testimonials section" id="testimonials">
+        <div class="container">
+            <h2 class="section-title text-center">What Parents & Students Say</h2>
+            <p class="section-subtitle text-center">Hear from families who've experienced the transformative power of our confidence-building program.</p>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"My daughter went from being afraid to raise her hand in class to volunteering to present her project to the whole grade. The change has been remarkable!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.pexels.com/photos/1326946/pexels-photo-1326946.jpeg" alt="Sarah Johnson" class="author-avatar" loading="lazy">
+                        <div>
+                            <div class="author-name">Sarah Johnson</div>
+                            <div class="author-role">Parent of 4th grader</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"I used to get stomach aches before school. Now I have tools to feel calm and confident. I even joined the school play!"</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.pexels.com/photos/1007066/pexels-photo-1007066.jpeg" alt="Ethan Martinez" class="author-avatar" loading="lazy">
+                        <div>
+                            <div class="author-name">Ethan Martinez</div>
+                            <div class="author-role">5th grade student</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"The activities were so fun my son didn't even realize he was learning important life skills. His teacher noticed the difference within two weeks."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.pexels.com/photos/32197561/pexels-photo-32197561.jpeg" alt="David Chen" class="author-avatar" loading="lazy">
+                        <div>
+                            <div class="author-name">David Chen</div>
+                            <div class="author-role">Parent of 3rd grader</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"I made two new friends from the course! We practice our confidence skills together and cheer each other on."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.pexels.com/photos/3769021/pexels-photo-3769021.jpeg" alt="Maya Patel" class="author-avatar" loading="lazy">
+                        <div>
+                            <div class="author-name">Maya Patel</div>
+                            <div class="author-role">4th grade student</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+  
+    <section class="pricing section" id="pricing">
+        <div class="container">
+            <h2 class="section-title text-center">Simple, Affordable Pricing</h2>
+            <p class="section-subtitle text-center">Choose the option that works best for your family's needs.</p>
+            
+            <div class="pricing-tabs">
+                <div class="pricing-tab active" data-tab="monthly">Monthly</div>
+                <div class="pricing-tab" data-tab="annual">Annual (Save 20%)</div>
+            </div>
+            
+            <div class="pricing-content active" id="monthlyPricing">
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <h3 class="pricing-title">Self-Paced Course</h3>
+                        <div class="pricing-price">$49<span class="pricing-duration">/month</span></div>
+                        <ul class="pricing-features">
+                            <li>4-week access to all course materials</li>
+                            <li>Interactive video lessons</li>
+                            <li>Downloadable worksheets</li>
+                            <li>Progress tracking</li>
+                            <li>Email support</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary enroll-btn">Enroll Now</a>
+                    </div>
+                    
+                    <div class="pricing-card">
+                        <div class="popular-badge">Most Popular</div>
+                        <h3 class="pricing-title">Guided Program</h3>
+                        <div class="pricing-price">$99<span class="pricing-duration">/month</span></div>
+                        <ul class="pricing-features">
+                            <li>Everything in Self-Paced, plus:</li>
+                            <li>Weekly live Q&A sessions</li>
+                            <li>Personalized feedback</li>
+                            <li>Small group activities</li>
+                            <li>Certificate of completion</li>
+                            <li>Parent resource guide</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary enroll-btn">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pricing-content" id="annualPricing">
+                <div class="pricing-grid">
+                    <div class="pricing-card">
+                        <h3 class="pricing-title">Self-Paced Course</h3>
+                        <div class="pricing-price">$39<span class="pricing-duration">/month</span></div>
+                        <ul class="pricing-features">
+                            <li>Full year access to all materials</li>
+                            <li>Interactive video lessons</li>
+                            <li>Downloadable worksheets</li>
+                            <li>Progress tracking</li>
+                            <li>Email support</li>
+                            <li>Updated content quarterly</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary enroll-btn">Enroll Now</a>
+                    </div>
+                    
+                    <div class="pricing-card">
+                        <div class="popular-badge">Most Popular</div>
+                        <h3 class="pricing-title">Guided Program</h3>
+                        <div class="pricing-price">$79<span class="pricing-duration">/month</span></div>
+                        <ul class="pricing-features">
+                            <li>Everything in Self-Paced, plus:</li>
+                            <li>Weekly live Q&A sessions</li>
+                            <li>Personalized feedback</li>
+                            <li>Small group activities</li>
+                            <li>Certificate of completion</li>
+                            <li>Parent resource guide</li>
+                            <li>Monthly progress reports</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary enroll-btn">Enroll Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="faq section" id="faq">
+        <div class="container">
+            <h2 class="section-title text-center">Frequently Asked Questions</h2>
+            <p class="section-subtitle text-center">Find answers to common questions about our confidence-building microcourse.</p>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What's the time commitment for this course?</span>
+                        <i class="fas fa-chevron-down faq-toggle"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>The course is designed to fit into busy schedules. Each week includes about 1.5 hours of video content and activities, which can be completed at your child's pace. The guided program adds one optional 45-minute live session per week.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is this course suitable for shy children?</span>
+                        <i class="fas fa-chevron-down faq-toggle"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! We specifically designed this course to help shy or hesitant children. All activities are optional and can be done at each child's comfort level. Many parents report significant progress even with very reserved children.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What technology do we need to participate?</span>
+                        <i class="fas fa-chevron-down faq-toggle"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You'll need a computer, tablet, or smartphone with internet access. The platform works on all modern browsers. For live sessions, a webcam is recommended but not required.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can parents participate with their children?</span>
+                        <i class="fas fa-chevron-down faq-toggle"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We encourage parent involvement, especially for younger students! The self-paced course allows you to go through materials together. The guided program includes special parent resources to help reinforce concepts at home.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What if my child doesn't like the course?</span>
+                        <i class="fas fa-chevron-down faq-toggle"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We offer a 14-day money-back guarantee. If your child doesn't engage with the material after trying at least two lessons, we'll provide a full refund.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="cta section">
+        <div class="container">
+            <h2 class="cta-title text-center">Ready to Boost Your Child's Confidence?</h2>
+            <p class="cta-subtitle text-center">Join hundreds of families who've helped their children develop the skills and mindset for success in school and beyond.</p>
+            <div class="cta-buttons">
+                <a href="#" class="btn btn-white" id="ctaEnrollBtn">Enroll Today</a>
+                <a href="#" class="btn btn-transparent">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <a href="#" class="footer-logo">Scoreazy</a>
+                    <p>Blending educational psychology, technology, and AI to deliver personalized learning for every student.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                    
+                    <form class="newsletter-form" id="newsletterForm">
+                        <input type="email" class="newsletter-input" placeholder="Your email address" required>
+                        <button type="submit" class="newsletter-submit">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Microcourses</h3>
+                    <ul>
+                        <li><a href="#">Confidence Building</a></li>
+                        <li><a href="#">Study Skills</a></li>
+                        <li><a href="#">Math Foundations</a></li>
+                        <li><a href="#">Creative Writing</a></li>
+                        <li><a href="#">Science Explorers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Parent Guides</a></li>
+                        <li><a href="#">Teacher Resources</a></li>
+                        <li><a href="#">Research</a></li>
+                        <li><a href="#">Webinars</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 Scoreazy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+     <script src="index.js"></script>
+    
+</body>
+</html>
